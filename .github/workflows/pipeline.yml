@@ -17,5 +17,5 @@ jobs:
           run: npm i
         - name: Check style        
           run: npm run eslint
-        - name: Run npm teste
-          run: run npm teste
+        - name: Npm run teste
+          run: npm run teste
