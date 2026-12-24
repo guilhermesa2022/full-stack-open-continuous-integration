@@ -7,3 +7,9 @@ describe('Pokedex', () => {
     await expect(page.getByText('Pokémon and Pokémon character names are trademarks of Nintendo.')).toBeVisible()
   })
 })
+
+test('can navigate from the main page to a pokemon page', async ({ page }) => {
+  await page.goto('')
+  await page.getByText('ivysaur').click()
+  await expect(page.getByText('chlorophyll')).toBeVisible()
+})
